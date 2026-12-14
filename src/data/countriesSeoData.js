@@ -28,11 +28,12 @@ export const countriesSeoData = {
         <h2>Top Attractions & Sightseeing in Abuja</h2>
 
         <h3>Aso Rock</h3>
-        <Image
-          src={${IMAGEKIT_URL} + "/aso-rock-abuja-image.png"}
+        <img
+          src="${IMAGEKIT_URL}/aso-rock-abuja-image.png"
           alt="Aso Rock Abuja"
-          width={1300}
-          height={900}
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -51,11 +52,12 @@ export const countriesSeoData = {
 
       <div>
         <h3>Nigerian National Mosque & National Christian Centre</h3>
-        <Image
-          src={${IMAGEKIT_URL} + "/nigerian-national-mosque-image.png"}
+        <img
+          src="${IMAGEKIT_URL}/nigerian-national-mosque-image.png"
           alt="National Mosque and Christian Centre Abuja"
-          width={1300}
-          height={900}
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -74,11 +76,12 @@ export const countriesSeoData = {
         
         <div>
         <h3>Wuse & Garki Shopping Districts</h3>
-        <Image
-          src={${IMAGEKIT_URL} + "/wuse-and-garki-shopping-district-image.png"}
+        <img
+          src="${IMAGEKIT_URL}/wuse-and-garki-shopping-district-image.png"
           alt="Wuse and Garki Shopping District Abuja"
-          width={1300}
-          height={900}
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -208,11 +211,12 @@ export const countriesSeoData = {
         <div>
             <h2>Top Attractions & Sightseeing in Accra</h2>
             <h3>Makola Market</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/makola-market.png"}
-                alt="Makola Market Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/makola-market.png"
+              alt="Makola Market Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -220,11 +224,12 @@ export const countriesSeoData = {
             </p>
 
             <h3>Labadi Beach</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/labadi-beach.png"}
-                alt="Labadi Beach Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/labadi-beach.png"
+              alt="Labadi Beach Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -232,11 +237,12 @@ export const countriesSeoData = {
             </p>
 
             <h3>Black Star Square</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/black-star-square.png"}
-                alt="Black Star Square Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/black-star-square.png"
+              alt="Black Star Square Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -244,11 +250,12 @@ export const countriesSeoData = {
             </p>
 
             <h3>Osu Oxford Street</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/osu-oxford-street.png"}
-                alt="Osu Oxford Street Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/osu-oxford-street.png"
+              alt="Osu Oxford Street Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -367,11 +374,12 @@ export const countriesSeoData = {
     <div>
         <h2>Top Attractions & Sightseeing in Bali</h2>
         <h3>Ubud – Cultural Heart of Bali</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/ubud-cultural-heart-of-bali.jpg"}
-            alt="Ubud Cultural Heart of Bali Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/ubud-cultural-heart-of-bali.jpg"
+          alt="Ubud Cultural Heart of Bali Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -379,11 +387,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Kuta & Seminyak Beaches</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/kuta-seminyak-beaches.jpg"}
-            alt="Kuta & Seminyak Beaches Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/kuta-seminyak-beaches.jpg"
+          alt="Kuta & Seminyak Beaches Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -391,11 +400,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Uluwatu Temple</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/uluwatu-temple.jpg"}
-            alt="Uluwatu Temple Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/uluwatu-temple.jpg"
+          alt="Uluwatu Temple Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -403,11 +413,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Tegalalang Rice Terraces</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/tegalalang-rice-terraces.jpg"}
-            alt="Tegalalang Rice Terraces Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/tegalalang-rice-terraces.jpg"
+          alt="Tegalalang Rice Terraces Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -415,11 +426,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Nusa Penida</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/nusa-penida.jpg"}
-            alt="Nusa Penida Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/nusa-penida.jpg"
+          alt="Nusa Penida Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -534,11 +546,12 @@ export const countriesSeoData = {
       <div>
         <h2>Top Attractions & Sightseeing in Bangkok</h2>
         <h3>The Grand Palace</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/grand-palace.jpg"}
-            alt="The Grand Palace Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/grand-palace.jpg"
+          alt="The Grand Palace Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -546,11 +559,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Wat Arun (Temple of Dawn)</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/wat-arun-temple-of-dawn.jpg"}
-            alt="Wat Arun (Temple of Dawn) Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/wat-arun-temple-of-dawn.jpg"
+          alt="Wat Arun (Temple of Dawn) Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -558,11 +572,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Wat Pho (Temple of the Reclining Buddha)</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/wat-pho-temple-of-the-reclining-buddha.jpg"}
-            alt="Wat Pho (Temple of the Reclining Buddha) Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/wat-pho-temple-of-the-reclining-buddha.jpg"
+          alt="Wat Pho (Temple of the Reclining Buddha) Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -570,11 +585,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Floating Markets</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/floating-markets.jpg"}
-            alt="Floating Markets Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/floating-markets.jpg"
+          alt="Floating Markets Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -582,11 +598,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Chatuchak Weekend Market</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/chatuchak-weekend-market.jpg"}
-            alt="Chatuchak Weekend Market Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/chatuchak-weekend-market.jpg"
+          alt="Chatuchak Weekend Market Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -594,11 +611,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Asiatique The Riverfront</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/asiatique-the-riverfront.jpg"}
-            alt="Asiatique The Riverfront Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/asiatique-the-riverfront.jpg"
+          alt="Asiatique The Riverfront Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -711,11 +729,12 @@ export const countriesSeoData = {
     <div>
         <h2>Top Attractions & Sightseeing in Dar es Salaam</h2>
         <h3>Kariakoo Market</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/kariakoo-market.jpg"}
-            alt="Kariakoo Market Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/kariakoo-market.jpg"
+          alt="Kariakoo Market Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -723,11 +742,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Coco Beach (Oyster Bay)</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/coco-beach-oyster-bay.jpg"}
-            alt="Coco Beach (Oyster Bay) Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/coco-beach-oyster-bay.jpg"
+          alt="Coco Beach (Oyster Bay) Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -735,11 +755,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>National Museum & House of Culture</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/national-museum-house-of-culture.jpg"}
-            alt="National Museum & House of Culture Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/national-museum-house-of-culture.jpg"
+          alt="National Museum & House of Culture Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -747,11 +768,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Azania Front Lutheran Church</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/azania-front-lutheran-church.jpg"}
-            alt="Azania Front Lutheran Church Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/azania-front-lutheran-church.jpg"
+          alt="Azania Front Lutheran Church Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -873,11 +895,12 @@ export const countriesSeoData = {
     <div>
         <h2>Top Attractions & Sightseeing in Delhi</h2>
         <h3>Red Fort (Lal Qila)</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/red-fort-lal-qila.jpg"}
-            alt="Red Fort (Lal Qila) Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/red-fort-lal-qila.jpg"
+          alt="Red Fort (Lal Qila) Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -885,11 +908,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>India Gate</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/india-gate.jpg"}
-            alt="India Gate Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/india-gate.jpg"
+          alt="India Gate Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -897,11 +921,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Qutub Minar</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/qutub-minar.jpg"}
-            alt="Qutub Minar Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/qutub-minar.jpg"
+          alt="Qutub Minar Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -920,11 +945,12 @@ export const countriesSeoData = {
         </ul>
 
         <h3>Lotus Temple</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/lotus-temple.jpg"}
-            alt="Lotus Temple Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/lotus-temple.jpg"
+          alt="Lotus Temple Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -932,11 +958,12 @@ export const countriesSeoData = {
         </p>
         
         <h3>Humayun’s Tomb</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/hamayun-tomb.jpg"}
-            alt="Humayun’s Tomb Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/hamayun-tomb.jpg"
+          alt="Humayun’s Tomb Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1050,11 +1077,12 @@ export const countriesSeoData = {
       <div>
         <h2>Top Attractions & Sightseeing in Dubai</h2>
         <h3>Burj Khalifa</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/burj-khalifa.jpg"}
-            alt="Burj Khalifa Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/burj-khalifa.jpg"
+          alt="Burj Khalifa Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1062,11 +1090,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Dubai Mall</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/dubai-mall.jpg"}
-            alt="Dubai Mall Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/dubai-mall.jpg"
+          alt="Dubai Mall Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1074,11 +1103,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Palm Jumeirah</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/palm-jumeirah.jpg"}
-            alt="Palm Jumeirah Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/palm-jumeirah.jpg"
+          alt="Palm Jumeirah Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1086,11 +1116,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Dubai Marina</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/dubai-marina.jpg"}
-            alt="Dubai Marina Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/dubai-marina.jpg"
+          alt="Dubai Marina Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1098,11 +1129,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Dubai Desert Safari</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/dubai-desert-safari.jpg"}
-            alt="Dubai Desert Safari Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/dubai-desert-safari.jpg"
+          alt="Dubai Desert Safari Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1216,11 +1248,12 @@ export const countriesSeoData = {
       <div>
         <h2>Top Attractions & Sightseeing in Egypt</h2>
         <h3>Pyramids of Giza & Great Sphinx</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/pyramids-of-giza-great-sphinx.jpg"}
-            alt="Pyramids of Giza & Great Sphinx Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/pyramids-of-giza-great-sphinx.jpg"
+          alt="Pyramids of Giza & Great Sphinx Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1228,11 +1261,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Egyptian Museum, Cairo</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/egyptian-museum-cairo.jpg"}
-            alt="Egyptian Museum, Cairo Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/egyptian-museum-cairo.jpg"
+          alt="Egyptian Museum, Cairo Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1372,11 +1406,12 @@ export const countriesSeoData = {
       <div>
         <h2>Top Attractions & Sightseeing in Entebbe</h2>
         <h3>Entebbe Botanical Gardens</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/entebbe-botanical-gardens.jpg"}
-            alt="Entebbe Botanical Gardens Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/entebbe-botanical-gardens.jpg"
+          alt="Entebbe Botanical Gardens Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1384,11 +1419,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Lake Victoria</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/lake-victoria.jpg"}
-            alt="Lake Victoria Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/lake-victoria.jpg"
+          alt="Lake Victoria Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1396,11 +1432,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Ngamba Island Chimpanzee Sanctuary</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/ngamba-island-chimpanzee-sanctuary.jpg"}
-            alt="Ngamba Island Chimpanzee Sanctuary Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/ngamba-island-chimpanzee-sanctuary.jpg"
+          alt="Ngamba Island Chimpanzee Sanctuary Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1408,11 +1445,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Uganda Wildlife Conservation Education Centre (UWEC)</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/uganda-wildlife-conservation-education-centre.jpg"}
-            alt="Uganda Wildlife Conservation Education Centre Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/uganda-wildlife-conservation-education-centre.jpg"
+          alt="Uganda Wildlife Conservation Education Centre Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1420,11 +1458,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Mabamba Swamp</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/mabamba-swamp.jpg"}
-            alt="Mabamba Swamp Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/mabamba-swamp.jpg"
+          alt="Mabamba Swamp Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1432,11 +1471,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Victoria Mall</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/victoria-mall.jpg"}
-            alt="Mabamba Swamp Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/victoria-mall.jpg"
+          alt="Mabamba Swamp Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1550,10 +1590,12 @@ export const countriesSeoData = {
     <div>
       <h2>Top Attractions & Sightseeing in Harare</h2>
       <h3>National Gallery Zimbabwe</h3>
-      <Image src={${IMAGEKIT_URL} + "/national-gallery-image-hararey.png"}
-        alt="National Gallery Image Harare" 
-        width={1300} 
-        height={900} 
+      <img
+        src="${IMAGEKIT_URL}/national-gallery-image-hararey.png"
+        alt="National Gallery Image Harare"
+        width="1300"
+        height="900"
+        loading="lazy"
       />
       <br />
       <p>Dive into Zimbabwe’s artistic soul at the National Gallery of Zimbabwe, showcasing contemporary African art, sculpture, and photography. A must-visit for cultural explorers.</p>
@@ -1561,7 +1603,13 @@ export const countriesSeoData = {
 
     <div>
       <h3>Harare Gardens</h3>
-      <Image src={${IMAGEKIT_URL} + "/harare-gardens.png"} alt="Harare Gardens Image" width={1300} height={900} />
+      <img
+        src="${IMAGEKIT_URL}/harare-gardens.png"
+        alt="Harare Gardens Image"
+        width="1300"
+        height="900"
+        loading="lazy"
+      />
       <br />
       <p>Relax amidst beautifully landscaped greenery at Harare Gardens, a perfect spot for picnics, strolls, and outdoor events in the heart of the city.</p>
     </div>
@@ -1577,11 +1625,12 @@ export const countriesSeoData = {
     </div>
     <div>
       <h3>Domboshava Caves</h3>
-      <Image
-        src={${IMAGEKIT_URL} + "/dombushava-caves-harare.png"}
+      <img
+        src="${IMAGEKIT_URL}/dombushava-caves-harare.png"
         alt="Domboshava Caves Harare"
-        width={1300}
-        height={900}
+        width="1300"
+        height="900"
+        loading="lazy"
       />
       <p>Immerse yourself in local culture at Mbane Musika, Harare’s largest market. Shop for fresh produce, crafts, textiles, and souvenirs for an authentic Zimbabwean experience.</p>
     </div>
@@ -1727,11 +1776,12 @@ export const countriesSeoData = {
       <div>
         <h2>Top Attractions & Sightseeing in Hong Kong</h2>
         <h3>Victoria Peak (The Peak)</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/victoria-peak.jpg"}
-            alt="Victoria Peak Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/victoria-peak.jpg"
+          alt="Victoria Peak Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1739,11 +1789,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Tsim Sha Tsui Promenade & Avenue of Stars</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/tsim-sha-tsui-promenade.jpg"}
-            alt="Tsim Sha Tsui Promenade Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/tsim-sha-tsui-promenade.jpg"
+          alt="Tsim Sha Tsui Promenade Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1751,11 +1802,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Hong Kong Disneyland</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/hong-kong-disneyland.jpg"}
-            alt="Hong Kong Disneyland Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/hong-kong-disneyland.jpg"
+          alt="Hong Kong Disneyland Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1763,11 +1815,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Ngong Ping 360 & Big Buddha</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/ngong-ping-360-big-buddha.jpg"}
-            alt="Ngong Ping 360 & Big Buddha Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/ngong-ping-360-big-buddha.jpg"
+          alt="Ngong Ping 360 & Big Buddha Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1775,11 +1828,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Temple Street Night Market</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/temple-street-night-market.jpg"}
-            alt="Temple Street Night Market Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/temple-street-night-market.jpg"
+          alt="Temple Street Night Market Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1895,11 +1949,12 @@ export const countriesSeoData = {
     <div>
         <h2>Top Attractions & Sightseeing in Islamabad</h2>
         <h3>Faisal Mosque</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/faisal-mosque.png"}
-            alt="Faisal Mosque Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/faisal-mosque.png"
+          alt="Faisal Mosque Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1907,11 +1962,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Margalla Hills National Park</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/margalla-hills-national-park.png"}
-            alt="Margalla Hills National Park Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/margalla-hills-national-park.png"
+          alt="Margalla Hills National Park Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1919,11 +1975,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Rawal Lake</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/rawal-lake.png"}
-            alt="Rawal Lake Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/rawal-lake.png"
+          alt="Rawal Lake Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1931,11 +1988,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Centaurus Mall</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/centaurus-mall.png"}
-            alt="Centaurus Mall Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/centaurus-mall.png"
+          alt="Centaurus Mall Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -1943,11 +2001,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Daman-e-Koh & Pir Sohawa</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/daman-e-koh-pir-sohawa.png"}
-            alt="Daman-e-Koh & Pir Sohawa Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/daman-e-koh-pir-sohawa.png"
+          alt="Daman-e-Koh & Pir Sohawa Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2060,11 +2119,12 @@ export const countriesSeoData = {
     <div>
         <h2>Top Attractions & Sightseeing in Japan</h2>
         <h3>Tokyo – The City of the Future</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/tokyo-city-of-the-future.jpg"}
-            alt="Tokyo City Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/tokyo-city-of-the-future.jpg"
+          alt="Tokyo City Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2072,11 +2132,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Kyoto – The Heart of Tradition</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/kyoto-heart-of-tradition.jpg"}
-            alt="Kyoto Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/kyoto-heart-of-tradition.jpg"
+          alt="Kyoto Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2084,11 +2145,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Osaka – Food, Fun & Nightlife</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/osaka-food-fun-nightlife.jpg"}
-            alt="Osaka Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/osaka-food-fun-nightlife.jpg"
+          alt="Osaka Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2096,11 +2158,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Nara – Land of Friendly Deer</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/nara-land-of-friendly-deer.jpg"}
-            alt="Nara Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/nara-land-of-friendly-deer.jpg"
+          alt="Nara Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2108,11 +2171,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Mount Fuji & Hakone</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/mount-fuji-hakone.jpg"}
-            alt="Mount Fuji & Hakone Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/mount-fuji-hakone.jpg"
+          alt="Mount Fuji & Hakone Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2227,11 +2291,12 @@ export const countriesSeoData = {
     <div>
         <h2>Top Attractions & Sightseeing in Jeddah</h2>
         <h3>Al Balad – The Historic Old Town</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/al-balad-historic-old-town.jpg"}
-            alt="Al Balad – The Historic Old Town Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/al-balad-historic-old-town.jpg"
+          alt="Al Balad – The Historic Old Town Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2239,11 +2304,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Jeddah Corniche</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/jeddah-corniche.jpg"}
-            alt="Jeddah Corniche Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/jeddah-corniche.jpg"
+          alt="Jeddah Corniche Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2251,11 +2317,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>King Fahd’s Fountain</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/king-fahds-fountain.jpg"}
-            alt="King Fahd’s Fountain Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/king-fahds-fountain.jpg"
+          alt="King Fahd’s Fountain Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2263,11 +2330,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Jeddah Waterfront</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/jeddah-waterfront.jpg"}
-            alt="Jeddah Waterfront Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/jeddah-waterfront.jpg"
+          alt="Jeddah Waterfront Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2275,11 +2343,12 @@ export const countriesSeoData = {
         </p>
         
         <h3>Mall of Arabia & Red Sea Mall</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/mall-of-arabia-red-sea-mall.jpg"}
-            alt="Red Sea Mall Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/mall-of-arabia-red-sea-mall.jpg"
+          alt="Red Sea Mall Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2394,11 +2463,12 @@ export const countriesSeoData = {
       <div>
         <h2>Top Attractions & Sightseeing in Johannesburg</h2>
         <h3>Apartheid Museum</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/apartheid-museum.jpg"}
-            alt="Apartheid Museum Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/apartheid-museum.jpg"
+          alt="Apartheid Museum Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2406,11 +2476,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Gold Reef City</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/gold-reef-city.jpg"}
-            alt="Gold Reef City Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/gold-reef-city.jpg"
+          alt="Gold Reef City Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2418,11 +2489,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Soweto & Vilakazi Street</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/soweto-vilakazi-street.jpg"}
-            alt="Soweto & Vilakazi Street Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/soweto-vilakazi-street.jpg"
+          alt="Soweto & Vilakazi Street Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2430,11 +2502,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Johannesburg Zoo</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/johannesburg-zoo.jpg"}
-            alt="Johannesburg Zoo Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/johannesburg-zoo.jpg"
+          alt="Johannesburg Zoo Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2442,11 +2515,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Pilanesberg & Kruger National Park</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/pilanesberg-kruger-national-park.jpg"}
-            alt="Pilanesberg & Kruger National Park Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/pilanesberg-kruger-national-park.jpg"
+          alt="Pilanesberg & Kruger National Park Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2555,11 +2629,12 @@ export const countriesSeoData = {
       <div>
           <h2>Top Attractions & Sightseeing in Khartoum</h2>
           <h3>Souq Omdurman</h3>
-          <Image
-              src={${IMAGEKIT_URL} + "/souq-omdurman.jpg"}
-              alt="Souq Omdurman Image"
-              width={1300}
-              height={900}
+          <img
+            src="${IMAGEKIT_URL}/souq-omdurman.jpg"
+            alt="Souq Omdurman Image"
+            width="1300"
+            height="900"
+            loading="lazy"
           />
           <br />
           <p>
@@ -2567,11 +2642,12 @@ export const countriesSeoData = {
           </p>
 
           <h3>The National Museum of Sudan</h3>
-          <Image
-              src={${IMAGEKIT_URL} + "/national-museum-sudan.jpg"}
-              alt="The National Museum of Sudan Image"
-              width={1300}
-              height={900}
+          <img
+            src="${IMAGEKIT_URL}/national-museum-sudan.jpg"
+            alt="The National Museum of Sudan Image"
+            width="1300"
+            height="900"
+            loading="lazy"
           />
           <br />
           <p>
@@ -2579,11 +2655,12 @@ export const countriesSeoData = {
           </p>
 
           <h3>The Nile Confluence Point</h3>
-          <Image
-              src={${IMAGEKIT_URL} + "/nile-confluence-point.jpg"}
-              alt="The Nile Confluence Point Image"
-              width={1300}
-              height={900}
+          <img
+            src="${IMAGEKIT_URL}/nile-confluence-point.jpg"
+            alt="The Nile Confluence Point Image"
+            width="1300"
+            height="900"
+            loading="lazy"
           />
           <br />
           <p>
@@ -2591,11 +2668,12 @@ export const countriesSeoData = {
           </p>
 
           <h3>Tuti Island</h3>
-          <Image
-              src={${IMAGEKIT_URL} + "/tuti-island.jpg"}
-              alt="Tuti Island Image"
-              width={1300}
-              height={900}
+          <img
+            src="${IMAGEKIT_URL}/tuti-island.jpg"
+            alt="Tuti Island Image"
+            width="1300"
+            height="900"
+            loading="lazy"
           />
           <br />
           <p>
@@ -2725,11 +2803,12 @@ export const countriesSeoData = {
       <div>
         <h2>Top Attractions & Sightseeing in Malaysia</h2>
         <h3>Kuala Lumpur – The Heart of Malaysia</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/kuala-lumpur-heart-of-malaysia.jpg"}
-            alt="Kuala Lumpur Petronas Towers Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/kuala-lumpur-heart-of-malaysia.jpg"
+          alt="Kuala Lumpur Petronas Towers Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2737,11 +2816,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Langkawi – The Jewel of Kedah</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/langkawi-jewel-of-kedah.jpg"}
-            alt="Langkawi Island Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/langkawi-jewel-of-kedah.jpg"
+          alt="Langkawi Island Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2749,11 +2829,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Penang – Culture, Food & Heritage</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/penang-culture-food-heritage.jpg"}
-            alt="Penang George Town Street Art Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/penang-culture-food-heritage.jpg"
+          alt="Penang George Town Street Art Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2761,11 +2842,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Cameron Highlands – Tea Plantations & Cool Climates</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/cameron-highlands-tea-plantations.jpg"}
-            alt="Cameron Highlands Tea Plantation Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/cameron-highlands-tea-plantations.jpg"
+          alt="Cameron Highlands Tea Plantation Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2773,19 +2855,21 @@ export const countriesSeoData = {
         </p>
 
         <h3>Malacca – A Walk Through History</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/malacca-walk-through-history.jpg"}
-            alt="Malacca Jonker Street Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/malacca-walk-through-history.jpg"
+          alt="Malacca Jonker Street Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
 
         <h3>Borneo (Sabah & Sarawak) – Wildlife & Rainforests</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/borneo-wildlife-rainforests.jpg"}
-            alt="Malacca Jonker Street Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/borneo-wildlife-rainforests.jpg"
+          alt="Malacca Jonker Street Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -2896,11 +2980,12 @@ export const countriesSeoData = {
                 <div>
                     <h2>Top Attractions & Sightseeing in the Maldives</h2>
                     <h3>Malé City</h3>
-                    <Image
-                        src={${IMAGEKIT_URL} + "/male-city.jpg"}
-                        alt="Malé City Image"
-                        width={1300}
-                        height={900}
+                    <img
+                      src="${IMAGEKIT_URL}/male-city.jpg"
+                      alt="Malé City Image"
+                      width="1300"
+                      height="900"
+                      loading="lazy"
                     />
                     <br />
                     <p>
@@ -2908,11 +2993,12 @@ export const countriesSeoData = {
                     </p>
 
                     <h3>Private Island Resorts</h3>
-                    <Image
-                        src={${IMAGEKIT_URL} + "/private-island-resorts.jpg"}
-                        alt="Private Island Resorts Image"
-                        width={1300}
-                        height={900}
+                    <img
+                      src="${IMAGEKIT_URL}/private-island-resorts.jpg"
+                      alt="Private Island Resorts Image"
+                      width="1300"
+                      height="900"
+                      loading="lazy"
                     />
                     <br />
                     <p>
@@ -2920,11 +3006,12 @@ export const countriesSeoData = {
                     </p>
 
                     <h3>Vaadhoo Island – Sea of Stars</h3>
-                    <Image
-                        src={${IMAGEKIT_URL} + "/vaadhoo-sea-of-stars.jpg"}
-                        alt="Vaadhoo Island Sea of Stars Image"
-                        width={1300}
-                        height={900}
+                    <img
+                      src="${IMAGEKIT_URL}/vaadhoo-sea-of-stars.jpg"
+                      alt="Vaadhoo Island Sea of Stars Image"
+                      width="1300"
+                      height="900"
+                      loading="lazy"
                     />
                     <br />
                     <p>
@@ -2932,11 +3019,12 @@ export const countriesSeoData = {
                     </p>
 
                     <h3>Banana Reef</h3>
-                    <Image
-                        src={${IMAGEKIT_URL} + "/banana-reef.jpg"}
-                        alt="Banana Reef Image"
-                        width={1300}
-                        height={900}
+                    <img
+                      src="${IMAGEKIT_URL}/banana-reef.jpg"
+                      alt="Banana Reef Image"
+                      width="1300"
+                      height="900"
+                      loading="lazy"
                     />
                     <br />
                     <p>
@@ -2944,11 +3032,12 @@ export const countriesSeoData = {
                     </p>
 
                     <h3>Maafushi Island</h3>
-                    <Image
-                        src={${IMAGEKIT_URL} + "/maafushi-island.jpg"}
-                        alt="Maafushi Island Image"
-                        width={1300}
-                        height={900}
+                    <img
+                      src="${IMAGEKIT_URL}/maafushi-island.jpg"
+                      alt="Maafushi Island Image"
+                      width="1300"
+                      height="900"
+                      loading="lazy"
                     />
                     <br />
                     <p>
@@ -3131,11 +3220,12 @@ export const countriesSeoData = {
     <div>
         <h2>Top Attractions & Sightseeing in Mogadishu</h2>
         <h3>Bakara Market</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/bakara-market.jpg"}
-            alt="Bakara Market Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/bakara-market.jpg"
+          alt="Bakara Market Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3143,11 +3233,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Liido Beach</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/liido-beach.jpg"}
-            alt="Liido Beach Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/liido-beach.jpg"
+          alt="Liido Beach Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3155,11 +3246,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>The Tomb of the Unknown Soldier</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/tomb-of-the-unknown-soldier.jpg"}
-            alt="Tomb of the Unknown Soldier Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/tomb-of-the-unknown-soldier.jpg"
+          alt="Tomb of the Unknown Soldier Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3167,11 +3259,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Mogadishu Lighthouse</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/mogadishu-lighthouse.jpg"}
-            alt="Mogadishu Lighthouse Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/mogadishu-lighthouse.jpg"
+          alt="Mogadishu Lighthouse Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3179,11 +3272,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Arba’a Rukun Mosque</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/arba-rukun-mosque.jpg"}
-            alt="Arba’a Rukun Mosque Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/arba-rukun-mosque.jpg"
+          alt="Arba’a Rukun Mosque Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3304,11 +3398,12 @@ export const countriesSeoData = {
 
           <h3>Sahara Camel Trek</h3>
 
-          <Image
-              src={${IMAGEKIT_URL} + "/sahara-camel-trek.png"}
-              alt="Sahara Camel Trek Image"
-              width={1300}
-              height={900}
+          <img
+            src="${IMAGEKIT_URL}/sahara-camel-trek.png"
+            alt="Sahara Camel Trek Image"
+            width="1300"
+            height="900"
+            loading="lazy"
           />
           <br />
           <p>
@@ -3316,11 +3411,12 @@ export const countriesSeoData = {
           </p>
 
           <h3>Fes Medina</h3>
-          <Image
-              src={${IMAGEKIT_URL} + "/fes-madina.png"}
-              alt="Fes Madina Image"
-              width={1300}
-              height={900}
+          <img
+            src="${IMAGEKIT_URL}/fes-madina.png"
+            alt="Fes Madina Image"
+            width="1300"
+            height="900"
+            loading="lazy"
           />
           <br />
           <p>
@@ -3328,11 +3424,12 @@ export const countriesSeoData = {
           </p>
 
           <h3>Chefchaouen Blue City</h3>
-          <Image
-              src={${IMAGEKIT_URL} + "/chefchaouen-blue-city-image.png"}
-              alt="Chefchaouen Blue City Image"
-              width={1300}
-              height={900}
+          <img
+            src="${IMAGEKIT_URL}/chefchaouen-blue-city-image.png"
+            alt="Chefchaouen Blue City Image"
+            width="1300"
+            height="900"
+            loading="lazy"
           />
           <br />
           <p>
@@ -3340,11 +3437,12 @@ export const countriesSeoData = {
           </p>
 
           <h3>Atlas Mountains</h3>
-          <Image
-              src={${IMAGEKIT_URL} + "/atlas-mountains-image.png"}
-              alt="Atlas Mountains Image"
-              width={1300}
-              height={900}
+          <img
+            src="${IMAGEKIT_URL}/atlas-mountains-image.png"
+            alt="Atlas Mountains Image"
+            width="1300"
+            height="900"
+            loading="lazy"
           />
           <br />
           <p>
@@ -3469,11 +3567,12 @@ export const countriesSeoData = {
     <div>
         <h2>Top Attractions & Sightseeing in Nairobi</h2>
         <h3>Nairobi National Park</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/nairobi-national-park.jpg"}
-            alt="Nairobi National Park Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/nairobi-national-park.jpg"
+          alt="Nairobi National Park Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3481,11 +3580,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Giraffe Centre</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/giraffe-centre.jpg"}
-            alt="Giraffe Centre Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/giraffe-centre.jpg"
+          alt="Giraffe Centre Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3493,11 +3593,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>David Sheldrick Wildlife Trust</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/david-sheldrick-wildlife-trust.jpg"}
-            alt="David Sheldrick Wildlife Trust Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/david-sheldrick-wildlife-trust.jpg"
+          alt="David Sheldrick Wildlife Trust Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3505,11 +3606,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Karen Blixen Museum</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/karen-blixen-museum.jpg"}
-            alt="Karen Blixen Museum Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/karen-blixen-museum.jpg"
+          alt="Karen Blixen Museum Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3517,11 +3619,12 @@ export const countriesSeoData = {
         </p>
         
         <h3>Maasai Market</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/maasai-market.jpg"}
-            alt="Maasai Market Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/maasai-market.jpg"
+          alt="Maasai Market Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3643,11 +3746,12 @@ export const countriesSeoData = {
         <div>
             <h2>Top Attractions & Sightseeing in New York</h2>
             <h3>Statue of Liberty</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/statue-of-liberty.png"}
-                alt="Statue of Liberty Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/statue-of-liberty.png"
+              alt="Statue of Liberty Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -3657,11 +3761,12 @@ export const countriesSeoData = {
 
         <div>
             <h3>Times Square</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/times-square.png"}
-                alt="Times Square Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/times-square.png"
+              alt="Times Square Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -3671,11 +3776,12 @@ export const countriesSeoData = {
 
         <div>
             <h3>Central Park</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/central-park.png"}
-                alt="Central Park Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/central-park.png"
+              alt="Central Park Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -3803,11 +3909,12 @@ export const countriesSeoData = {
     <div>
         <h2>Top Attractions & Sightseeing in Qatar</h2>
         <h3>Doha Corniche</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/doha-corniche.jpg"}
-            alt="Doha Corniche Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/doha-corniche.jpg"
+          alt="Doha Corniche Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3815,11 +3922,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Museum of Islamic Art</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/museum-of-islamic-art.jpg"}
-            alt="Museum of Islamic Art Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/museum-of-islamic-art.jpg"
+          alt="Museum of Islamic Art Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3827,11 +3935,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Katara Cultural Village</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/katara-cultural-village.jpg"}
-            alt="Katara Cultural Village Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/katara-cultural-village.jpg"
+          alt="Katara Cultural Village Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3839,11 +3948,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>The Pearl-Qatar</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/the-pearl-qatar.jpg"}
-            alt="The Pearl-Qatar Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/the-pearl-qatar.jpg"
+          alt="The Pearl-Qatar Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3851,11 +3961,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Souq Waqif</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/souq-waqif.jpg"}
-            alt="Souq Waqif Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/souq-waqif.jpg"
+          alt="Souq Waqif Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -3973,11 +4084,12 @@ export const countriesSeoData = {
         <div>
             <h2>Top Attractions & Sightseeing in Singapore</h2>
             <h3>Marina Bay Sands & SkyPark</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/marina-bay-sands-skypark.jpg"}
-                alt="Marina Bay Sands & SkyPark Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/marina-bay-sands-skypark.jpg"
+              alt="Marina Bay Sands & SkyPark Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -3985,11 +4097,12 @@ export const countriesSeoData = {
             </p>
 
             <h3>Gardens by the Bay</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/gardens-by-the-bay.jpg"}
-                alt="Gardens by the Bay Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/gardens-by-the-bay.jpg"
+              alt="Gardens by the Bay Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -3997,11 +4110,12 @@ export const countriesSeoData = {
             </p>
 
             <h3>Sentosa Island</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/sentosa-island.jpg"}
-                alt="Sentosa Island Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/sentosa-island.jpg"
+              alt="Sentosa Island Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -4009,11 +4123,12 @@ export const countriesSeoData = {
             </p>
 
             <h3>Singapore Botanic Gardens</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/singapore-botanic-gardens.jpg"}
-                alt="Singapore Botanic Gardens Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/singapore-botanic-gardens.jpg"
+              alt="Singapore Botanic Gardens Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -4021,11 +4136,12 @@ export const countriesSeoData = {
             </p>
 
             <h3>Chinatown, Little India & Kampong Glam</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/chinatown-little-india-kampong-glam.jpg"}
-                alt="Chinatown, Little India & Kampong Glam Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/chinatown-little-india-kampong-glam.jpg"
+              alt="Chinatown, Little India & Kampong Glam Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -4033,11 +4149,12 @@ export const countriesSeoData = {
             </p>
 
             <h3>Clarke Quay</h3>
-            <Image
-                src={${IMAGEKIT_URL} + "/clarke-quay.jpg"}
-                alt="Clarke Quay Image"
-                width={1300}
-                height={900}
+            <img
+              src="${IMAGEKIT_URL}/clarke-quay.jpg"
+              alt="Clarke Quay Image"
+              width="1300"
+              height="900"
+              loading="lazy"
             />
             <br />
             <p>
@@ -4177,11 +4294,12 @@ export const countriesSeoData = {
       <div>
         <h2>Top Attractions & Sightseeing in Thailand</h2>
         <h3>Bangkok – Temples, Markets & Nightlife</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/bangkok-temples-markets-nightlife.jpg"}
-            alt="Bangkok Temples, Markets & Nightlife Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/bangkok-temples-markets-nightlife.jpg"
+          alt="Bangkok Temples, Markets & Nightlife Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -4189,11 +4307,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Phuket – Beaches & Island Adventures</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/phuket-beaches-island-adventures.jpg"}
-            alt="Phuket Beaches & Island Adventures Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/phuket-beaches-island-adventures.jpg"
+          alt="Phuket Beaches & Island Adventures Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -4201,11 +4320,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Chiang Mai – Mountains & Culture</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/chiang-mai-mountains-culture.jpg"}
-            alt="Chiang Mai Mountains & Culture Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/chiang-mai-mountains-culture.jpg"
+          alt="Chiang Mai Mountains & Culture Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -4213,11 +4333,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Pattaya – Entertainment & Water Activities</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/pattaya-entertainment-water-activities.jpg"}
-            alt="Pattaya Entertainment & Water Activities Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/pattaya-entertainment-water-activities.jpg"
+          alt="Pattaya Entertainment & Water Activities Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -4225,11 +4346,12 @@ export const countriesSeoData = {
         </p>
 
         <h3>Krabi – Crystal Waters & Limestone Cliffs</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/krabi-crystal-waters-limestone-cliffs.jpg"}
-            alt="Krabi Crystal Waters & Limestone Cliffs Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/krabi-crystal-waters-limestone-cliffs.jpg"
+          alt="Krabi Crystal Waters & Limestone Cliffs Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -4339,11 +4461,12 @@ export const countriesSeoData = {
     <div>
         <h2>Top Attractions & Sightseeing in Turkey</h2>
         <h3>Istanbul – The City of Two Continents</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/istanbul-city-of-two-continents.jpg"}
-            alt="Istanbul – The City of Two Continents Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/istanbul-city-of-two-continents.jpg"
+          alt="Istanbul – The City of Two Continents Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>
@@ -4357,11 +4480,12 @@ export const countriesSeoData = {
         </ul>
 
         <h3>Cappadocia</h3>
-        <Image
-            src={${IMAGEKIT_URL} + "/cappadocia-hot-air-balloons.jpg"}
-            alt="Cappadocia Hot Air Balloons Image"
-            width={1300}
-            height={900}
+        <img
+          src="${IMAGEKIT_URL}/cappadocia-hot-air-balloons.jpg"
+          alt="Cappadocia Hot Air Balloons Image"
+          width="1300"
+          height="900"
+          loading="lazy"
         />
         <br />
         <p>

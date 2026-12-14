@@ -16,6 +16,7 @@ export default function CountryPageClient({ country }) {
   const [isSticky, setIsSticky] = useState(false)
   const formRef = useRef(null)
   const formContainerRef = useRef(null)
+  const contentRef = useRef(null)
 
   // Track destination view on mount
   useEffect(() => {
@@ -27,6 +28,29 @@ export default function CountryPageClient({ country }) {
       });
     }
   }, [country]);
+
+  // Hide images whose source is missing so a dead CDN link doesn't leave a
+  // broken-image box in the middle of the article text
+  useEffect(() => {
+    const container = contentRef.current
+    if (!container) return
+
+    const hide = (img) => { img.style.display = 'none' }
+    const isBroken = (img) => img.complete && img.naturalWidth === 0
+
+    // `error` doesn't bubble, so listen on the capture phase
+    const handleError = (e) => {
+      if (e.target.tagName === 'IMG') hide(e.target)
+    }
+    container.addEventListener('error', handleError, true)
+
+    // Catch images that already failed before this effect ran
+    container.querySelectorAll('img').forEach((img) => {
+      if (isBroken(img)) hide(img)
+    })
+
+    return () => container.removeEventListener('error', handleError, true)
+  }, [country.content])
 
   useEffect(() => {
     const handleScroll = () => {
@@ -77,7 +101,7 @@ export default function CountryPageClient({ country }) {
 
       <div className="relative bg-gray-50 rounded-lg shadow overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-0">
-          <div className="prose prose-blue max-w-none country-html-content px-4 py-6 md:px-8 md:py-10">
+          <div ref={contentRef} className="prose prose-blue max-w-none country-html-content px-4 py-6 md:px-8 md:py-10">
             <div dangerouslySetInnerHTML={{ __html: country.content }} />
           </div>
           {/* Form (right) */}
