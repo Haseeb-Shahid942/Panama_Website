@@ -4065,6 +4065,166 @@ export const countriesSeoData = {
 </section>
   `
     },
+    shanghai: {
+        name: "Shanghai",
+        title: "Flights to Shanghai | China's Modern Metropolis",
+        description: "Book flights to Shanghai from the UK. Great fares, easy booking, and expert travel support with Panama Travel.",
+        images: [
+            `${IMAGEKIT_URL}/pthome/shanghai.webp?tr=w-1400,fo-auto`,
+        ],
+        content: `
+      <section>
+      <h2>Shanghai Travel: Discover China’s Modern Metropolis</h2>
+      <p>
+        Welcome to Shanghai, a colourful mosaic of cultures and flavours where gleaming skyscrapers meet historic waterfronts and East meets West in a dynamic, ever-evolving cityscape. From the colonial facades of the Bund to the futuristic towers of Pudong, Shanghai travel offers a city that feels both timeless and years ahead.
+        Whether you’re planning a family holiday, a business trip, or a first visit to China, panamatravel.co.uk brings you the best Shanghai flights and complete travel packages to make your journey smooth and memorable.
+      </p>
+
+      <div>
+        <h2>Top Attractions & Sightseeing in Shanghai</h2>
+        <h3>The Bund</h3>
+        <img
+          src="${IMAGEKIT_URL}/the-bund.jpg"
+          alt="The Bund Image"
+          width="1300"
+          height="900"
+          loading="lazy"
+        />
+        <br />
+        <p>
+            Shanghai’s most famous waterfront promenade, lined with grand colonial-era buildings on one side and the glittering Pudong skyline across the Huangpu River. Best visited at sunset, when the towers light up.
+        </p>
+
+        <h3>Shanghai Tower & Pudong Skyline</h3>
+        <img
+          src="${IMAGEKIT_URL}/shanghai-tower.jpg"
+          alt="Shanghai Tower Image"
+          width="1300"
+          height="900"
+          loading="lazy"
+        />
+        <br />
+        <p>
+            China’s tallest building offers one of the world’s highest observation decks, with sweeping views over the city. The surrounding Lujiazui district is home to the Oriental Pearl Tower and Shanghai World Financial Center.
+        </p>
+
+        <h3>Nanjing Road</h3>
+        <img
+          src="${IMAGEKIT_URL}/nanjing-road.jpg"
+          alt="Nanjing Road Image"
+          width="1300"
+          height="900"
+          loading="lazy"
+        />
+        <br />
+        <p>
+            One of the world’s busiest shopping streets, stretching from the Bund to People’s Square. Expect department stores, international brands, neon signs, and some of the city’s best street food.
+        </p>
+
+        <h3>Shanghai Disneyland</h3>
+        <img
+          src="${IMAGEKIT_URL}/shanghai-disneyland.jpg"
+          alt="Shanghai Disneyland Image"
+          width="1300"
+          height="900"
+          loading="lazy"
+        />
+        <br />
+        <p>
+            A favourite for families, with the Enchanted Storybook Castle, themed lands, parades, and evening fireworks. Plan a full day here, and book tickets in advance during holidays.
+        </p>
+      </div>
+
+      <div>
+        <h2>Hotels & Accommodation in Shanghai</h2>
+        <p>
+            Shanghai offers everything from five-star riverside hotels along the Bund and modern towers in Pudong to boutique stays in the leafy former French Concession and budget-friendly options near People’s Square. Panamatravel.co.uk provides exclusive deals on hotel bookings for a comfortable and convenient stay.
+        </p>
+        <p>
+            If you're planning your trip and want to explore other destinations or services, visit <a href='/'>Panama Travel</a> to discover curated travel packages, flight deals, and hotel options across Asia and beyond.
+        </p>
+      </div>
+
+      <div>
+        <h2>Flights & Ticket Booking to Shanghai</h2>
+        <p>
+            Fly conveniently to Shanghai Pudong International Airport (PVG) or Shanghai Hongqiao International Airport (SHA) with our cheap Shanghai flights and flexible booking options. With panamatravel.co.uk, you can:
+        </p>
+        <ul>
+            <li>Book Shanghai tickets easily online.</li>
+            <li>Access discounted group and family flight packages.</li>
+            <li>Enjoy 24/7 customer support for changes and travel assistance.</li>
+            <li>Explore multi-city trips across China and wider Asia.</li>
+        </ul>
+        <p>
+            Book early to secure the best Shanghai flights and travel packages tailored to your journey.
+        </p>
+        <p>
+            If you have questions about your flights or need help planning your Shanghai holidays, don’t hesitate to <a href='/contact-us'>contact our experts</a>. Our team is available 24/7 to provide personalized assistance and ensure a smooth booking experience.
+        </p>
+      </div>
+
+      <div>
+        <h2>Dining, Nightlife & Shopping in Shanghai</h2>
+        <p>
+            Shanghai is one of Asia’s great food cities. Try soup dumplings (xiaolongbao), pan-fried shengjianbao, and fresh river seafood, then move on to rooftop bars overlooking the Bund or jazz clubs in the former French Concession. For shopping, Nanjing Road and Huaihai Road cover global brands, while Tianzifang and the old town lanes are better for crafts and souvenirs.
+        </p>
+      </div>
+
+      <div>
+        <h2>Shanghai Day Trips & Experiences</h2>
+        <p>
+            There is plenty to explore just beyond the city centre:
+        </p>
+        <ul>
+            <li>Zhujiajiao Water Town: A canal town of stone bridges and wooden boats, about an hour from the city.</li>
+            <li>Yu Garden & Old Town: Classical Ming-dynasty gardens surrounded by a lively bazaar.</li>
+            <li>Suzhou: Famous for its UNESCO-listed classical gardens, reachable in around 30 minutes by high-speed train.</li>
+            <li>Hangzhou & West Lake: A scenic lakeside escape, popular as an overnight trip.</li>
+            <li>Huangpu River Cruise: See the Bund and Pudong skylines lit up from the water.</li>
+        </ul>
+        <p>
+            Whether you are travelling for culture, food, business, or family fun, Shanghai holidays offer an easy mix of all four.
+        </p>
+      </div>
+
+      <div>
+        <h2>Travel Tips for Shanghai</h2>
+        <ul>
+            <li><b>Best time to visit:</b> March to May and September to November (mild, comfortable weather).</li>
+            <li><b>Currency:</b> Chinese Yuan (CNY).</li>
+            <li><b>Language:</b> Mandarin and Shanghainese (English spoken in hotels and tourist areas).</li>
+            <li><b>Transport:</b> An extensive metro network, taxis, buses, and the Maglev train to Pudong Airport.</li>
+            <li>
+                <b>Essentials:</b> Comfortable walking shoes, a translation app, and a transport card for the metro.
+            </li>
+            <li><b>Visa:</b> UK travellers normally need a Chinese visa, so apply well before you fly. Check the latest entry rules before booking.</li>
+        </ul>
+        <p>
+            For more Shanghai travel guides and tips, visit our <a href='/blogs/'>Panama Travel Blogs</a>.
+        </p>
+      </div>
+
+      <div>
+        <h2>Why Choose <a href="/">Panama Travel</a> for Shanghai Travel</h2>
+        <p>At Panama Travel, we strive to deliver seamless Shanghai travel experiences through:</p>
+        <ul>
+            <li>Affordable Shanghai flights and hotel bookings.</li>
+            <li>Tailored holiday packages for families, couples, business travelers, and adventure seekers.</li>
+            <li>Expert guidance on Shanghai attractions, activities, and sightseeing.</li>
+            <li>Hassle-free ticketing and 24/7 customer support.</li>
+        </ul>
+        <p>
+            Make your Shanghai journey unforgettable—book your Shanghai tickets and travel packages today with
+            <b>panamatravel.co.uk</b> and start exploring China’s most exciting city.
+        </p>
+        <p>
+            Learn more about our services on our <a href="/about-us/"><b>About Us</b></a> page.
+        </p>
+      </div>
+    </section>
+  `
+    },
     singapore: {
         name: "Singapore",
         title: "Flights to Singapore | Discover Asia's Gateway",
