@@ -10,7 +10,7 @@ import { useScrollContext } from "../providers/ScrollContext";
 const menuLinks = [
   { label: "Home", to: "home-section", type: "scroll", icon: <FiHome size={18} /> },
   { label: "Flights", to: "top-flight-routes-section", type: "scroll", icon: <FiBriefcase size={18} /> },
-  { label: "Destinations", to: "destinations-section", type: "scroll", icon: <FiMapPin size={18} /> },
+  { label: "Destinations", href: "/destinations/", type: "route", icon: <FiMapPin size={18} /> },
   // { label: "Services", to: "what-we-offer-section", type: "scroll", icon: <FiSun size={18} /> },
   { label: "Blogs", href: "/blogs/", type: "route", icon: <FiBookOpen size={18} /> },
   { label: "About Us", href: "/about-us/", type: "route", icon: <FiInfo size={18} /> },

@@ -1,8 +1,24 @@
 'use client'
 
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect, forwardRef } from 'react';
 import AIRPORTS from './airportsarray.json'; // Import JSON data from local file
 import Select from 'react-select'; // Import react-select
+
+// react-select builds its own internal ids and a11y live-region text, which
+// never line up between the server render and the first client render, so the
+// whole page fails hydration. Mount it only after hydration and keep a
+// same-sized placeholder in its spot so the form doesn't jump.
+const ClientSelect = forwardRef(function ClientSelect(props, ref) {
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => setMounted(true), []);
+
+  if (!mounted) {
+    return <div className={props.className} style={{ minHeight: 38 }} aria-hidden="true" />;
+  }
+
+  return <Select ref={ref} {...props} />;
+});
 import Swal from 'sweetalert2';
 
 import Flatpickr from 'react-flatpickr';
@@ -430,13 +446,14 @@ const ContactForm = () => {
               <span>Flexible Dates</span>
             </label>
             <div className="hidden md:flex">
-              <Select
+              <ClientSelect
                 className="w-full border-none"
                 value={classTypeOptions.find(opt => opt.value === formData.classType)}
                 onChange={(selected) => setFormData({ ...formData, classType: selected.value })}
                 options={classTypeOptions}
                 isDisabled={loading}
                 aria-label="Travel class"
+                instanceId="class-type-desktop"
                 inputId="class-type-desktop"
                 styles={{
                   control: (provided) => ({
@@ -470,7 +487,7 @@ const ContactForm = () => {
           {/* Second Row */}
           <div className="flex flex-col lg:flex-row gap-2 lg:gap-4 mb-2 lg:mb-1">
             <div className="flex-1 relative">
-              <Select
+              <ClientSelect
                 className="w-full text-sm bg-transparent"
                 value={formData.from ? { label: formData.from, value: formData.from } : null}
                 onChange={(selected) => handleSelect(selected.value, 'from')}
@@ -479,11 +496,12 @@ const ContactForm = () => {
                 ref={fromInputRef}
                 styles={customStyles}
                 aria-label="Departure airport"
+                instanceId="from-airport"
                 inputId="from-airport"
               />
             </div>
             <div className="flex-1 relative">
-              <Select
+              <ClientSelect
                 className="w-full text-sm"
                 value={formData.to ? { label: formData.to, value: formData.to } : null}
                 onChange={(selected) => handleSelect(selected.value, 'to')}
@@ -492,6 +510,7 @@ const ContactForm = () => {
                 ref={toInputRef}
                 styles={customStyles}
                 aria-label="Destination airport"
+                instanceId="to-airport"
                 inputId="to-airport"
               />
             </div>
@@ -621,13 +640,14 @@ const ContactForm = () => {
 
 
               <div className="flex md:hidden w-full box-border">
-                <Select
+                <ClientSelect
                   className="w-full border-none box-border"
                   value={classTypeOptions.find(opt => opt.value === formData.classType)}
                   onChange={(selected) => setFormData({ ...formData, classType: selected.value })}
                   options={classTypeOptions}
                   isDisabled={loading}
                   aria-label="Travel class"
+                  instanceId="class-type-mobile"
                   inputId="class-type-mobile"
                   styles={{
                     control: (provided) => ({

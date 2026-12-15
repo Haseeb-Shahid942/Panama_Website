@@ -2105,9 +2105,10 @@ export const countriesSeoData = {
         title: "Flights to Japan | Explore Culture & Innovation",
         description: "Book your flight to Japan from the UK. Discover culture, technology, and great fares with Panama Travel.",
         images: [
-            // `${IMAGEKIT_OLD_URL}/japan1.webp?tr=w-1400,fo-auto`,
-            // `${IMAGEKIT_OLD_URL}/japan2.webp?tr=w-1400,fo-auto`,
-            // `${IMAGEKIT_OLD_URL}/japan5.webp?tr=w-1400,fo-auto`
+            `${IMAGEKIT_URL}/mount-fuji-hakone.jpg`,
+            `${IMAGEKIT_URL}/tokyo-city-of-the-future.jpg`,
+            `${IMAGEKIT_URL}/kyoto-heart-of-tradition.jpg`,
+            `${IMAGEKIT_URL}/osaka-food-fun-nightlife.jpg`,
         ],
         content: `
     <section>
@@ -3378,9 +3379,10 @@ export const countriesSeoData = {
         title: "Flights to Morocco | Explore the Magic of North Africa",
         description: "Discover Morocco with our affordable flights from the UK. Enjoy comfort, culture, and easy booking with Panama Travel.",
         images: [
-            // `${IMAGEKIT_OLD_URL}/morocco1.webp?tr=w-1400,fo-auto`,
-            // `${IMAGEKIT_OLD_URL}/morocco2.webp?tr=w-1400,fo-auto`,
-            // `${IMAGEKIT_OLD_URL}/morocco3.webp?tr=w-1400,fo-auto`
+            `${IMAGEKIT_URL}/chefchaouen-blue-city-image.png`,
+            `${IMAGEKIT_URL}/sahara-camel-trek.png`,
+            `${IMAGEKIT_URL}/fes-madina.png`,
+            `${IMAGEKIT_URL}/atlas-mountains-image.png`,
         ],
         content: `
     <section>
@@ -3894,9 +3896,10 @@ export const countriesSeoData = {
         title: "Flights to Qatar | Modern Travel Experience | Panama Travel Ltd",
         description: "Book your flight to Qatar from the UK. Enjoy affordable fares and a modern travel experience.",
         images: [
-            // `${IMAGEKIT_OLD_URL}/qatar1.webp?tr=w-1400,fo-auto`,
-            // `${IMAGEKIT_OLD_URL}/qatar2.webp?tr=w-1400,fo-auto`,
-            // `${IMAGEKIT_OLD_URL}/qatar3.webp?tr=w-1400,fo-auto`
+            `${IMAGEKIT_URL}/doha-corniche.jpg`,
+            `${IMAGEKIT_URL}/the-pearl-qatar.jpg`,
+            `${IMAGEKIT_URL}/museum-of-islamic-art.jpg`,
+            `${IMAGEKIT_URL}/katara-cultural-village.jpg`,
         ],
         content: `
     <section>

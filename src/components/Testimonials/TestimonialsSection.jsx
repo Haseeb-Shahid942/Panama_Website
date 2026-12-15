@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect } from "react";
+import { useMounted } from "../../hooks/useMounted";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Autoplay } from "swiper";
 import "swiper/css";
@@ -70,6 +71,9 @@ const testimonials = [
 ];
 
 function TestimonialsSection({ data }) {
+  // Swiper's loop duplicates slides on the client only, so turn it on after mount
+  const mounted = useMounted();
+
   useEffect(() => {
     // Required to force Swiper navigation buttons to re-bind after render (for SSR/Next.js)
   }, []);
@@ -103,7 +107,7 @@ function TestimonialsSection({ data }) {
           delay: 1500, // <-- rotate every 1.5s
           disableOnInteraction: false, // keeps autoplay after user interaction
         }}
-        loop={true}
+        loop={mounted}
         spaceBetween={20}
         breakpoints={{
           0: { slidesPerView: 1 },

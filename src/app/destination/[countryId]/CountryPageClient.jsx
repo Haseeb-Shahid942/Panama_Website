@@ -11,9 +11,12 @@ import 'swiper/css/pagination'
 import { useState, useEffect, useRef } from 'react'
 import InquiryForm from '@/components/UI/Forms/InquiryForm'
 import { trackDestinationView } from '@/utils/facebookPixel'
+import { useMounted } from '@/hooks/useMounted'
 
 export default function CountryPageClient({ country }) {
   const [isSticky, setIsSticky] = useState(false)
+  // Swiper's loop duplicates slides on the client only, so turn it on after mount
+  const mounted = useMounted()
   const formRef = useRef(null)
   const formContainerRef = useRef(null)
   const contentRef = useRef(null)
@@ -84,7 +87,7 @@ export default function CountryPageClient({ country }) {
         modules={[Autoplay, EffectFade, Navigation, Pagination]}
         effect="fade"
         autoplay={{ delay: 2000, pauseOnMouseEnter: false }}
-        loop
+        loop={mounted}
         pagination={{ clickable: true }}
         className="rounded-lg shadow-lg overflow-hidden mb-6"
       >

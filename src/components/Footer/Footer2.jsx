@@ -133,7 +133,7 @@ export default function SiteFooter() {
           <FooterLink>Partner With Us</FooterLink>
         </div> */}
         <div className="space-y-1 flex flex-col text-sm">
-          <ScrollLink onClick={() => handleSectionClick('destinations-section')}>Popular Destinations</ScrollLink>
+          <FooterLink link={'/destinations/'}>Popular Destinations</FooterLink>
           <ScrollLink onClick={() => handleSectionClick('exclusive-section')}>Exclusive Offers</ScrollLink>
           <ScrollLink onClick={() => handleSectionClick('flights-section')}>Flights</ScrollLink>
           <ScrollLink onClick={() => handleSectionClick('what-we-offer-section')}>Our Services</ScrollLink>

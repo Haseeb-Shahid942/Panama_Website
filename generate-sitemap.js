@@ -30,6 +30,7 @@ if (countries.length === 0) {
 
 const links = [
   { url: '/', changefreq: 'daily', priority: 1.0, lastmod: new Date().toISOString() },
+  { url: '/destinations/', changefreq: 'weekly', priority: 0.9, lastmod: new Date().toISOString() },
   { url: '/blogs/', changefreq: 'daily', priority: 0.9, lastmod: new Date().toISOString() },
   { url: '/about-us/', changefreq: 'monthly', priority: 0.8, lastmod: new Date().toISOString() },
   { url: '/contact-us/', changefreq: 'monthly', priority: 0.8, lastmod: new Date().toISOString() },

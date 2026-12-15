@@ -1,6 +1,7 @@
 "use client";
 // components/reviews/GoogleReviewsSection.jsx
 import { useEffect } from "react";
+import { useMounted } from "../../hooks/useMounted";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Autoplay } from "swiper";
 import "swiper/css";
@@ -47,6 +48,9 @@ const googleReviews = [
 ];
 
 export default function GoogleReviewsSection({ data }) {
+  // Swiper's loop duplicates slides on the client only, so turn it on after mount
+  const mounted = useMounted();
+
   useEffect(() => {
     // If using SSR, sometimes Swiper nav needs a re-bind after mount.
   }, []);
@@ -91,7 +95,7 @@ export default function GoogleReviewsSection({ data }) {
       <Swiper
         modules={[Navigation, Autoplay]}
         navigation={{ prevEl: "#google-prev", nextEl: "#google-next" }}
-        loop={true}
+        loop={mounted}
         autoplay={{
           delay: 2000, // <-- rotate every 1.5s
           disableOnInteraction: false, // keeps autoplay after user interaction
